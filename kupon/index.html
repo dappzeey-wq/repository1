@@ -1,93 +1,210 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> sosmed</title>
+    <meta name="description" content="Kupon Special TourGuide - Dapatkan diskon dan promo menarik untuk wisata gunung">
+    <title>Kupon Special - TourGuide</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .page-header {
+            padding: 60px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .coupon-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .coupon-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .coupon-header {
+            background: linear-gradient(135deg, #e74c3c 0%, #f39c12 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .coupon-body {
+            padding: 30px;
+        }
+        
+        .coupon-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .coupon-text {
+            color: #555555;
+            line-height: 1.6;
+        }
+        
+        .btn-custom {
+            background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+            color: white;
+        }
+        
+        .footer-info {
+            background: rgba(0,0,0,0.5);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
 </head>
-<body class="bg-dark">
-   <!-- nav section start -->
-   <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
-    <!-- bg-dark  dan navbar-dark untuk navbarnya -->
-     <!-- text-light biar textnya nyala -->
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">TourGuide</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/paket/">paket</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            others
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/contact/">contact</a></li>
-            <li><a class="dropdown-item active" href="/kupon/">kupon</a></li>
-          </ul>
-        </li>
-      </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-light" type="submit">Search</button>
-        <!-- btn-outline-succes jadi warnanya hijau biar bagus ganti light -->
-      </form>
-    </div>
-  </div>
-</nav>
-<!-- nav section end -->
+<body>
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">🏔️ TourGuide</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/paket/">Paket</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Lainnya
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="/contact/">Contact</a></li>
+                            <li><a class="dropdown-item active" href="/kupon/">Kupon</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/sosmed/">Sosmed</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input class="form-control me-2" type="search" placeholder="Cari kupon..." aria-label="Search" id="searchInput">
+                    <button class="btn btn-outline-light" type="submit">Cari</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
 
-<!-- first layout start-->
-    <div class="container-fluid">
-        <!-- style heigt biar layarnya full hitam 100 ph -->
-        <!-- fluid biar paddingnya 100% -->
-         <!-- bg-dark biar ada paddingnya  -->
-          <!-- text-light biar textnya berwarna -->
-           <h1 class="text-light">KUPON</h1>
-           <div class="accordion accordion-flush" id="accordionFlushExample">
-  <div class="accordion-item">
-    <h2 class="accordion-header" id="flush-headingOne">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-        Kupon yang tersedia minggu ini
-      </button>
-    </h2>
-    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Mohon maaf, tidak ada kupon yang tersedia minggu ini 😊</div>
+    <!-- Page Header -->
+    <div class="container-fluid page-header">
+        <h1>Kupon Special</h1>
+        <p>Dapatkan diskon dan promo menarik untuk perjalanan wisata gunung Anda!</p>
     </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header" id="flush-headingTwo">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-     Kupon yang kamu miliki
-      </button>
-    </h2>
-    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Kupon liburan ber-3</div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header" id="flush-headingThree">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-        Kupon Expired
-      </button>
-    </h2>
-    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Tidak ada kupon expired saat ini</div>
-    </div>
-  </div>
-</div>
-  </div>
-</div>
-<!-- first layout end -->
 
+    <!-- Coupon Cards Section -->
+    <div class="container py-4">
+        <div class="row g-4">
+            <!-- Card 1: Available Coupons -->
+            <div class="col-lg-4 col-md-6">
+                <div class="coupon-card">
+                    <div class="coupon-header">
+                        <h5>📅 Kupon Minggu Ini</h5>
+                    </div>
+                    <div class="coupon-body">
+                        <h6 class="coupon-title">Kupon Tersedia</h6>
+                        <p class="coupon-text">Mohon maaf, tidak ada kupon yang tersedia minggu ini 😊</p>
+                        <p class="coupon-text">Tetap pantau update kami untuk promo menarik selanjutnya!</p>
+                        <button class="btn btn-custom w-100" onclick="alert('Kupon akan segera tersedia!')">Notifikasi Saya</button>
+                    </div>
+                </div>
+            </div>
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+            <!-- Card 2: Your Coupons -->
+            <div class="col-lg-4 col-md-6">
+                <div class="coupon-card">
+                    <div class="coupon-header">
+                        <h5>🎉 Kupon Anda</h5>
+                    </div>
+                    <div class="coupon-body">
+                        <h6 class="coupon-title">Kupon Liburan Ber-3</h6>
+                        <p class="coupon-text">Diskon 15% untuk paket wisata 3 hari ke gunung pilihan Anda!</p>
+                        <p class="coupon-text"><strong>Kode:</strong> LIBURAN3</p>
+                        <p class="coupon-text"><strong>Berlaku hingga:</strong> 31 Desember 2023</p>
+                        <button class="btn btn-custom w-100" onclick="alert('Kupon berhasil digunakan!')">Gunakan Kupon</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Expired Coupons -->
+            <div class="col-lg-4 col-md-6">
+                <div class="coupon-card">
+                    <div class="coupon-header">
+                        <h5>⏰ Kupon Expired</h5>
+                    </div>
+                    <div class="coupon-body">
+                        <h6 class="coupon-title">Tidak Ada Expired</h6>
+                        <p class="coupon-text">Tidak ada kupon expired saat ini. Semua kupon Anda masih aktif!</p>
+                        <p class="coupon-text">Gunakan kupon sebelum masa berlaku habis untuk mendapatkan diskon maksimal.</p>
+                        <button class="btn btn-custom w-100" onclick="alert('Lihat semua kupon aktif')">Lihat Semua</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Info -->
+    <div class="footer-info">
+        <p class="mb-0">💚 Bergabunglah dengan komunitas pendaki kami | ⭐ Rating 4.9/5.0</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    
+    <script>
+        function handleSearch(event) {
+            event.preventDefault();
+            const searchValue = document.getElementById('searchInput').value;
+            if (searchValue.trim()) {
+                alert(`Mencari kupon: ${searchValue}`);
+                // Implementasi pencarian kupon
+            }
+            return false;
+        }
+    </script>
 </body>
 </html>

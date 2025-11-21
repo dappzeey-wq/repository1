@@ -1,158 +1,285 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HOMEPAGE</title>
+    <meta name="description" content="Dappzeey Tour Service - Jelajahi keindahan gunung Indonesia bersama guide profesional">
+    <title>Dappzeey Tour Service - Mountain Tour Guide</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            filter: brightness(0.8);
+        }
+        
+        .carousel-caption {
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .carousel-caption h5 {
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        
+        .hero-section {
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .hero-logo {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 20px 0;
+            background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+            height: 100%;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .service-card .card-body {
+            padding: 30px;
+        }
+        
+        .service-card h5 {
+            color: #000000;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .service-card .card-text {
+            color: #777777;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        
+        .badge-custom {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: linear-gradient(135deg, #e74c3c 0%, #f39c12 100%);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 1rem;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        
+        .btn-custom {
+            background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+            color: white;
+        }
+        
+        .stats-highlight {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .section-services {
+            padding: 40px 0;
+        }
+    </style>
 </head>
-<body class="bg-dark">
-   <!-- nav section start -->
-     <div class="container-fluid text-light"
-    style="height: 100vh;">
-        <!-- style heigt biar layarnya full hitam 100 ph -->
-        <!-- fluid biar paddingnya 100% -->
-         <!-- bg-dark biar ada paddingnya  -->
-          <!-- text-light biar textnya berwarna -->
-
-          <!-- carousel images -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
-    <!-- bg-dark  dan navbar-dark untuk navbarnya -->
-     <!-- text-light biar textnya nyala -->
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">TourGuide</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="/">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/paket/">paket</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            others
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/contact/">contact</a></li>
-            <li><a class="dropdown-item" href="/kupon/">kupon</a></li>
-          </ul>
-        </li>
-      </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-light" type="submit">Search</button>
-        <!-- btn-outline-succes jadi warnanya hijau biar bagus ganti light -->
-      </form>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">🏔️ TourGuide</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/paket/">Paket</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Lainnya
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="/contact/">Contact</a></li>
+                        <li><a class="dropdown-item" href="/kupon/">Kupon</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                <input class="form-control me-2" type="search" placeholder="Cari destinasi..." aria-label="Search" id="searchInput">
+                <button class="btn btn-outline-light" type="submit">Cari</button>
+            </form>
+        </div>
     </div>
-  </div>
 </nav>
-<!-- nav section end -->
 
-<!-- first layout start-->
-   
-            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="assets/pendaki3.jpg" class="d-block w-100" alt="Tour Guide 1" style="height: 400px;">
-      <div class="carousel-caption ">
-        <h5>✨Kerinci Tour✨</h5>
-        <p>menjelajahi gunung tertinggi dipulau sumatra</p>
-      </div>
+    <!-- Carousel -->
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=500&fit=crop" class="d-block w-100" alt="Gunung Kerinci">
+                <div class="carousel-caption">
+                    <h5>🏔️ Kerinci Tour</h5>
+                    <p>Menjelajahi gunung tertinggi di Pulau Sumatera</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&h=500&fit=crop" class="d-block w-100" alt="Gunung Rinjani">
+                <div class="carousel-caption">
+                    <h5>⛰️ Rinjani Tour</h5>
+                    <p>Menjelajahi gunung tertinggi di Pulau Lombok</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=1200&h=500&fit=crop" class="d-block w-100" alt="Gunung Merbabu">
+                <div class="carousel-caption">
+                    <h5>🌄 Merbabu Tour</h5>
+                    <p>Menjelajahi gunung terindah di Pulau Jawa</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
     </div>
-    <div class="carousel-item">
-      <img src="assets/rinjani.JPG" class="d-block w-100" alt="Tour Guide 2" style="height: 400px;">
-      <div class="carousel-caption ">
-        <h5>✨Rinjani Tour✨</h5>
-        <p>menjelajahi gunung tertinggi di pulau lombok</p>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="assets/merbabu.png" class="d-block w-100" alt="Tour Guide2 3" style="height: 400px;">
-      <div class="carousel-caption ">
-        <h5>✨Merbabu Tour✨</h5>
-        <p>menjelajahi gunung terindah dipulau jawa</p>
-      </div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
 
+    <!-- Hero Section -->
+    <div class="container-fluid text-light hero-section">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-12">
+                <img src="assets/gua.jpg" 
+                     class="hero-logo rounded-circle border border-4 border-light" 
+                     width="200" 
+                     height="200" 
+                     alt="Dappzeey Tour Logo"
+                     style="object-fit: cover; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <h1 class="hero-title">✨ Dappzeey Tour Service ✨</h1>
+                <p class="lead">Berpengalaman lebih dari <span class="stats-highlight">500+</span> pendakian di seluruh Indonesia</p>
+                <p class="text-white-50">🏆 Guide profesional bersertifikat | 🎯 Keamanan terjamin | 💯 Kepuasan dijamin</p>
+            </div>
+        </div>
+    </div>
 
-          <!-- end of carousel images -->
-  <div class="row text-center align-items-center">
-        <!-- text-center biar textnya ketengah, items-center biar pas ketengah-->
-    <div class="col-12 ">  
-        <!-- col itu ada 12 bar dan border untuk ngasih garis kotak -->
-         <img src="assets/pick-removebg-preview.png" width="210" height="210"/>
-     <h2>✨Dappzeey Tour Service✨</h2>
-     <i>berpengalaman lebih dari <span style="color: brown;">500+</span> pulau di indonesia</i>
-        <!-- span untuk merahin 300+ -->
-        <!-- style width biar gambarnya full -->
-      <!-- kalau mau masukin gambar ketik img/ -->
-    </div>
-  </div>
-  <div class="row text-dark mt-4">
-    <!-- mt buat ngasih jarak  -->
-  <div class="col-sm-4 g-4">
-    <!-- g buat ngasih jarak juga -->
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title text-center">Tour Bersama Saya</h5>
-        <p class="card-text">Ayo ikut tour bersama saya dan nikmati pengalaman seru yang tak terlupakan!</p>
-        <a href="/contact/" class="btn btn-dark d-block">Hubungi Sekarang</a>
-        <!-- btn-dark biar item  -->
-         <!-- d-block biar panjang itemnya -->
-      </div>
-      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark">
-    $20 
-    </span>
-    </div>
-  </div>
-  <div class="col-sm-4 g-4">
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title text-center">Paket Tour Terbaik</h5>
-        <p class="card-text">Temukan destinasi impianmu dengan paket tour terbaik dan harga bersahabat!</p>
-        <a href="/paket" class="btn btn-dark d-block">Biaya Paket</a>
-      </div>
-        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark">
-    $10 
-    </span>
-    </div>
-  </div>
-  <div class="col-sm-4 g-4">
-    <div class="card">
-      <div class="card-body">
-        <h5 class="card-title text-center">Special Kupon</h5>
-        <p class="card-text">Dapatkan Special Kupon dan nikmati perjalanan tour bersama saya dengan harga terbaik!</p>
-        <a href="/kupon" class="btn btn-dark d-block">Lihat Lebih Lengkap</a>
-      </div>
-        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark">
-    $5 
-    </span>
-    </div>
-  </div>
-</div>
-</div>
-<!-- first layout end -->
+    <!-- Services Section -->
+    <div class="container section-services">
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card position-relative">
+                    <span class="badge-custom">Rp 500K</span>
+                    <div class="card-body text-center">
+                        <div class="display-4 mb-3">🏕️</div>
+                        <h5>Tour Bersama Kami</h5>
+                        <p class="card-text">Ayo ikut tour bersama kami dan nikmati pengalaman mendaki gunung yang tak terlupakan dengan guide profesional!</p>
+                        <a href="/contact/" class="btn btn-custom d-block">Hubungi Sekarang</a>
+                    </div>
+                </div>
+            </div>
 
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card position-relative">
+                    <span class="badge-custom">Rp 500K - 1,5JT</span>
+                    <div class="card-body text-center">
+                        <div class="display-4 mb-3">⛰️</div>
+                        <h5>Paket Tour Terbaik</h5>
+                        <p class="card-text">Temukan paket pendakian gunung impianmu dengan harga terbaik! Dari pemula hingga profesional, semua ada!</p>
+                        <a href="/paket/" class="btn btn-custom d-block">Lihat Paket</a>
+                    </div>
+                </div>
+            </div>
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card position-relative">
+                    <span class="badge-custom">Diskon 20%</span>
+                    <div class="card-body text-center">
+                        <div class="display-4 mb-3">🎁</div>
+                        <h5>Kupon Special</h5>
+                        <p class="card-text">Dapatkan kupon special dan nikmati perjalanan tour gunung bersama kami dengan harga terbaik dan promo menarik!</p>
+                        <a href="/kupon/" class="btn btn-custom d-block">Dapatkan Kupon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Info -->
+    <div class="container-fluid text-light text-center py-4">
+        <p class="mb-0">💚 Trusted by <strong>5000+</strong> happy climbers | ⭐ Rating 4.9/5.0</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    
+    <script>
+        function handleSearch(event) {
+            event.preventDefault();
+            const searchValue = document.getElementById('searchInput').value;
+            if (searchValue.trim()) {
+                alert(`Mencari destinasi: ${searchValue}`);
+                // Implementasi pencarian
+            }
+            return false;
+        }
+    </script>
 </body>
 </html>

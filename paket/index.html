@@ -1,133 +1,236 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gallery</title>
+    <meta name="description" content="Paket wisata TourGuide - Jelajahi keindahan Indonesia">
+    <title>Paket Wisata - TourGuide</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .package-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            background: white;
+            margin-bottom: 20px;
+        }
+        
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .package-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .package-card:hover .package-img {
+            transform: scale(1.05);
+        }
+        
+        .price-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        
+        .card-title {
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        
+        .page-header {
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+    </style>
 </head>
-<body class="bg-dark">
-  <div class="container-fluid text-light"
-    style="height: 100vh;">
-   <!-- nav section start -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
-    <!-- bg-dark  dan navbar-dark untuk navbarnya -->
-     <!-- text-light biar textnya nyala -->
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">TourGuide</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" href="/paket/">paket</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            others
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/contact/">contact</a></li>
-            <li><a class="dropdown-item" href="/kupon/">kupon</a></li>
-          </ul>
-        </li>
-      </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-light" type="submit">Search</button>
-        <!-- btn-outline-succes jadi warnanya hijau biar bagus ganti light -->
-      </form>
-    </div>
-  </div>
-</nav>
-<!-- nav section end -->
-
-<!-- first layout start-->
-    <div class="container-fluid  text-dark m-4"
-    style="height: 100vh;">
-    <div class="row justify-content-center">
-        <!-- style heigt biar layarnya full hitam 100 ph -->
-        <!-- fluid biar paddingnya 100% -->
-         <!-- bg-dark biar ada paddingnya  -->
-          <!-- text-light biar textnya berwarna -->
-           <div class="card mb-3" style="max-width: 540px; cursor: pointer;">
-            
-               <div class="d-flex gap-3">
-
-  <!-- Card 1 -->
-  <div class="card m-3" style="max-width: 100%;">
-  <div class="row g-0">
-    <div class="col-md-3">
-      <img src="pemdangan.jpg" 
-           class="img-fluid " 
-           alt="..."
-           style="width: 100%; height: 220px; object-fit: cover;">
-    </div>
-    <div class="col-md-9">
-      <div class="card-body">
-        <h5 class="card-title">Paket Entry Class</h5>
-        <p class="card-text">Nikmati perjalanan bersama saya dengan biaya yang sangat terjangkau dan dapat menikmati keindahan Indonesia.</p>
-        <p class="card-text"><small class="text-muted">Rp. 500.000 / orang</small></p>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-  <!-- Card 2 -->
-  <div class="card m-3" style="max-width: 100%;">
-  <div class="row g-0">
-    <div class="col-md-3">
-      <img src="pemdangan.jpg" 
-           class="img-fluid " 
-           alt="..."
-           style="width: 100%; height: 220px; object-fit: cover;">
-    </div>
-    <div class="col-md-9">
-      <div class="card-body">
-        <h5 class="card-title">Paket Medium Class</h5>
-        <p class="card-text">Nikmati perjalanan bersama saya dengan biaya yang sangat terjangkau dan dapat menikmati keindahan Indonesia.</p>
-        <p class="card-text"><small class="text-muted">Rp. 1.000.000 / orang</small></p>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-  <!-- card 3 -->
-  <div class="card m-3" style="max-width: 100%;">
-  <div class="row g-0">
-    <div class="col-md-3">
-      <img src="pemdangan.jpg" 
-           class="img-fluid " 
-           alt="..."
-           style="width: 100%; height: 220px; object-fit: cover;">
-    </div>
-    <div class="col-md-9">
-      <div class="card-body">
-        <h5 class="card-title">Paket High Class</h5>
-        <p class="card-text">Nikmati perjalanan bersama saya dengan biaya yang sangat terjangkau dan dapat menikmati keindahan Indonesia.</p>
-        <p class="card-text"><small class="text-muted">Rp. 1.500.000 / orang</small></p>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-</div>
-
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">🌏 TourGuide</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/paket/">Paket</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Lainnya
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="/contact/">Contact</a></li>
+                            <li><a class="dropdown-item" href="/kupon/">Kupon</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input class="form-control me-2" type="search" placeholder="Cari paket..." aria-label="Search" id="searchInput">
+                    <button class="btn btn-outline-light" type="submit">Cari</button>
+                </form>
             </div>
-  
-</div>
-</div>
-<!-- first layout end -->
+        </div>
+    </nav>
 
+    <!-- Page Header -->
+    <div class="container-fluid text-light page-header">
+        <h1>⛰️ Paket Wisata Gunung</h1>
+        <p>Taklukkan puncak impian Anda bersama guide profesional kami</p>
+    </div>
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- Package Cards Section -->
+    <div class="container py-4">
+        <div class="row g-4">
+            <!-- Card 1: Entry Class -->
+            <div class="col-12">
+                <div class="package-card">
+                    <div class="row g-0">
+                        <div class="col-md-3">
+                            <img src="https://marketplace.canva.com/Yq3g4/MAEEwPYq3g4/1/tl/canva-smoky-mountains-MAEEwPYq3g4.jpg"
+                                 class="package-img" 
+                                 alt="Paket Entry Class - Pemandangan Indonesia">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body">
+                                <h5 class="card-title">🥾 Paket Entry Class - Pendaki Pemula</h5>
+                                <p class="card-text">Cocok untuk pemula yang ingin mulai mendaki gunung! Nikmati pendakian gunung 1-2 hari dengan jalur yang mudah dan aman.</p>
+                                <p class="card-text mb-2"><strong>Fasilitas:</strong></p>
+                                <ul class="small mb-2">
+                                    <li>Guide berpengalaman</li>
+                                    <li>Logistik dasar (makan 3x sehari)</li>
+                                    <li>P3K standar</li>
+                                    <li>Destinasi: Gunung Merbabu / Papandayan</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price-tag">Rp 500.000 / orang</span>
+                                    <button class="btn btn-primary" onclick="selectPackage('Entry Class - Pendaki Pemula', 500000)">Pilih Paket</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Medium Class -->
+            <div class="col-12">
+                <div class="package-card">
+                    <div class="row g-0">
+                        <div class="col-md-3">
+                            <img src="https://images.unsplash.com/photo-1518070588484-2b53926cba76?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z3VudW5nfGVufDB8fDB8fHwwp"
+                                 class="package-img" 
+                                 alt="Paket Medium Class - Wisata Indonesia">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body">
+                                <h5 class="card-title">⛺ Paket Medium Class - Petualang Sejati</h5>
+                                <p class="card-text">Untuk Anda yang sudah punya pengalaman mendaki! Jelajahi gunung dengan tingkat kesulitan menengah dan pemandangan yang spektakuler.</p>
+                                <p class="card-text mb-2"><strong>Fasilitas:</strong></p>
+                                <ul class="small mb-2">
+                                    <li>Guide profesional + Porter</li>
+                                    <li>Logistik lengkap (makan 4x + snack)</li>
+                                    <li>Tenda & sleeping bag berkualitas</li>
+                                    <li>P3K + Oksigen portable</li>
+                                    <li>Dokumentasi foto & video</li>
+                                    <li>Destinasi: Gunung Semeru / Rinjani</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price-tag">Rp 1.000.000 / orang</span>
+                                    <button class="btn btn-primary" onclick="selectPackage('Medium Class - Petualang Sejati', 1000000)">Pilih Paket</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: High Class -->
+            <div class="col-12">
+                <div class="package-card">
+                    <div class="row g-0">
+                        <div class="col-md-3">
+                            <img src="https://backpackerjakarta.com/wp-content/uploads/2017/12/gunung-merapi-boyolali.jpg" 
+                                 class="package-img" 
+                                 alt="Paket High Class - Wisata Premium">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body">
+                                <h5 class="card-title">🏔️ Paket High Class - Ekspedisi Premium</h5>
+                                <p class="card-text">Pengalaman mendaki kelas dunia dengan fasilitas terlengkap! Taklukkan puncak tertinggi Indonesia dengan standar keamanan dan kenyamanan maksimal.</p>
+                                <p class="card-text mb-2"><strong>Fasilitas:</strong></p>
+                                <ul class="small mb-2">
+                                    <li>Private guide expert + Tim Porter profesional</li>
+                                    <li>Catering premium & nutrition plan</li>
+                                    <li>Peralatan camping profesional (tenda 4 season)</li>
+                                    <li>Medical support & Oxygen tank</li>
+                                    <li>Satellite communication device</li>
+                                    <li>Drone documentation & GoPro footage</li>
+                                    <li>Sertifikat pendakian resmi</li>
+                                    <li>Destinasi: Gunung Cartenz Pyramid / Kerinci</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price-tag">Rp 1.500.000 / orang</span>
+                                    <button class="btn btn-primary" onclick="selectPackage('High Class - Ekspedisi Premium', 1500000)">Pilih Paket</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    
+    <script>
+        function selectPackage(packageName, price) {
+            alert(`Anda memilih ${packageName} dengan harga Rp ${price.toLocaleString('id-ID')}\n\nTerima kasih! Anda akan diarahkan ke halaman pembayaran.`);
+            // Redirect ke halaman booking/pembayaran
+            // window.location.href = '/booking/?package=' + encodeURIComponent(packageName);
+        }
+        
+        function handleSearch(event) {
+            event.preventDefault();
+            const searchValue = document.getElementById('searchInput').value;
+            if (searchValue.trim()) {
+                alert(`Mencari: ${searchValue}`);
+                // Implementasi pencarian
+            }
+            return false;
+        }
+    </script>
 </body>
 </html>

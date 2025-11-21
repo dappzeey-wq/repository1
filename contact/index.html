@@ -1,68 +1,340 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contact</title>
+    <meta name="description" content="Hubungi Dappzeey Tour Service untuk booking tour gunung">
+    <title>Contact - Dappzeey Tour Service</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .page-header {
+            padding: 50px 0 30px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .contact-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .contact-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+        
+        .contact-info {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            margin: 15px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            color: white;
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-right: 20px;
+            min-width: 60px;
+            text-align: center;
+        }
+        
+        .contact-details h5 {
+            margin: 0;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .contact-details p {
+            margin: 5px 0 0 0;
+            opacity: 0.9;
+        }
+        
+        .form-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        .form-section h3 {
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        
+        .form-control, .form-select {
+            border-radius: 10px;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+        
+        .form-control:focus, .form-select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+        
+        .btn-submit {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            color: white;
+            padding: 12px 40px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        
+        .btn-submit:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            color: white;
+        }
+        
+        .social-media {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .social-icon {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            line-height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin: 0 10px;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            color: white;
+        }
+        
+        .business-hours {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+        
+        .business-hours h6 {
+            color: #2c3e50;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+    </style>
 </head>
-<body class="bg-dark">
-   <!-- nav section start -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
-    <!-- bg-dark  dan navbar-dark untuk navbarnya -->
-     <!-- text-light biar textnya nyala -->
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">TourGuide</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/paket/">paket</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            others
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item active" href="/contact/">contact</a></li>
-            <li><a class="dropdown-item" href="/kupon/">kupon</a></li>
-          </ul>
-        </li>
-      </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-light" type="submit">Search</button>
-        <!-- btn-outline-succes jadi warnanya hijau biar bagus ganti light -->
-      </form>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">🏔️ TourGuide</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/paket/">Paket</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Lainnya
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item active" href="/contact/">Contact</a></li>
+                            <li><a class="dropdown-item" href="/kupon/">Kupon</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input class="form-control me-2" type="search" placeholder="Cari destinasi..." aria-label="Search" id="searchInput">
+                    <button class="btn btn-outline-light" type="submit">Cari</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="container-fluid text-light page-header">
+        <h1>📞 Hubungi Kami</h1>
+        <p>Siap membantu merencanakan petualangan gunung Anda!</p>
     </div>
-  </div>
-</nav>
-<!-- nav section end -->
 
-<!-- first layout start-->
-    <div class="container-fluid text-light">
-        <div class="alert alert-primary" role="alert">
-  <h1 class="text-center">Kontak Saya</h1>
-  <p class="text-center">
-    Whatsapp: 085768977615
-    Instagram: @mhmddavaa7
-  </p>
-</div>
-        <!-- style heigt biar layarnya full hitam 100 ph -->
-        <!-- fluid biar paddingnya 100% -->
-         <!-- bg-dark biar ada paddingnya  -->
-          <!-- text-light biar textnya berwarna -->
-  
-  </div>
-</div>
-<!-- first layout end -->
+    <!-- Contact Section -->
+    <div class="contact-container">
+        <!-- Contact Info Cards -->
+        <div class="contact-card">
+            <h3 class="text-center text-dark mb-4">💬 Informasi Kontak</h3>
+            
+            <!-- WhatsApp -->
+            <a href="https://wa.me/6285768977615" target="_blank" class="contact-info">
+                <div class="contact-icon">📱</div>
+                <div class="contact-details">
+                    <h5>WhatsApp</h5>
+                    <p>085768977615</p>
+                    <small>Chat langsung untuk booking cepat</small>
+                </div>
+            </a>
+            
+            <!-- Instagram -->
+            <a href="https://instagram.com/mhmddavaa7" target="_blank" class="contact-info">
+                <div class="contact-icon">📸</div>
+                <div class="contact-details">
+                    <h5>Instagram</h5>
+                    <p>@mhmddavaa7</p>
+                    <small>Follow untuk update tour & promo</small>
+                </div>
+            </a>
+            
+            <!-- Email -->
+            <a href="mailto:dappzeey.tour@gmail.com" class="contact-info">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-details">
+                    <h5>Email</h5>
+                    <p>dappzeey@gmail.com</p>
+                    <small>Kirim inquiry detail via email</small>
+                </div>
+            </a>
+            
+            <!-- Business Hours -->
+            <div class="business-hours">
+                <h6>⏰ Jam Operasional</h6>
+                <p class="mb-1"><strong>Senin - Jumat:</strong> 08:00 - 20:00 WIB</p>
+                <p class="mb-1"><strong>Sabtu - Minggu:</strong> 09:00 - 18:00 WIB</p>
+                <p class="mb-0"><small class="text-muted">Respon cepat via WhatsApp 24/7</small></p>
+            </div>
+        </div>
 
+        <!-- Contact Form -->
+        <div class="form-section">
+            <h3 class="text-center">📝 Formulir Booking</h3>
+            <p class="text-center text-muted mb-4">Isi formulir di bawah untuk konsultasi gratis</p>
+            
+            <form onsubmit="return handleFormSubmit(event)">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="name" class="form-label">Nama Lengkap *</label>
+                        <input type="text" class="form-control" id="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="phone" class="form-label">No. WhatsApp *</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="08xxxxxxxxxx" required>
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="email@example.com">
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="package" class="form-label">Paket Tour *</label>
+                        <select class="form-select" id="package" required>
+                            <option value="">Pilih Paket</option>
+                            <option value="entry">Entry Class - Rp 500K</option>
+                            <option value="medium">Medium Class - Rp 1JT</option>
+                            <option value="high">High Class - Rp 1.5JT</option>
+                            <option value="custom">Custom Package</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="participants" class="form-label">Jumlah Peserta *</label>
+                        <input type="number" class="form-control" id="participants" placeholder="Berapa orang?" min="1" required>
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="date" class="form-label">Tanggal Rencana *</label>
+                    <input type="date" class="form-control" id="date" required>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="message" class="form-label">Pesan / Pertanyaan</label>
+                    <textarea class="form-control" id="message" rows="4" placeholder="Ceritakan rencana trip Anda atau pertanyaan lainnya..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-submit">Kirim Pesan 🚀</button>
+            </form>
+        </div>
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+        <!-- Social Media -->
+        <div class="social-media">
+            <h5 class="text-light mb-3">Follow Kami di Social Media</h5>
+            <a href="https://instagram.com/mhmddavaa7" target="_blank" class="social-icon" title="Instagram">📸</a>
+            <a href="https://wa.me/6285768977615" target="_blank" class="social-icon" title="WhatsApp">💬</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    
+    <script>
+        function handleSearch(event) {
+            event.preventDefault();
+            const searchValue = document.getElementById('searchInput').value;
+            if (searchValue.trim()) {
+                alert(`Mencari: ${searchValue}`);
+            }
+            return false;
+        }
+        
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const packageType = document.getElementById('package').value;
+            const participants = document.getElementById('participants').value;
+            const date = document.getElementById('date').value;
+            const message = document.getElementById('message').value;
+            
+            // Format pesan WhatsApp
+            const waMessage = `Halo! Saya ingin booking tour gunung.%0A%0ANama: ${name}%0ANo. HP: ${phone}%0APaket: ${packageType}%0AJumlah: ${participants} orang%0ATanggal: ${date}%0APesan: ${message}`;
+            
+            // Redirect ke WhatsApp
+            window.open(`https://wa.me/6285768977615?text=${waMessage}`, '_blank');
+            
+            return false;
+        }
+    </script>
 </body>
 </html>
